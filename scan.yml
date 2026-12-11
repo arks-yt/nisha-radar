@@ -1,0 +1,32 @@
+name: Nisha scan
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: nisha-scan
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Аналіз ніш
+        run: node cloud/scan.js
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          DAILY_BUDGET: ${{ vars.DAILY_BUDGET }}
+          THRESHOLD: ${{ vars.THRESHOLD }}
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+      - name: Зберегти результати
+        run: |
+          git config user.name "nisha-bot"
+          git config user.email "nisha-bot@users.noreply.github.com"
+          git add cloud/state.json cloud/results.json
+          git diff --cached --quiet || (git commit -m "scan $(date -u +%F_%H:%M)" && git push)

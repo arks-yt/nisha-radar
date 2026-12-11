@@ -1,0 +1,16 @@
+{
+  "name": "Ніша Радар — аналіз ніш YouTube",
+  "short_name": "Ніша Радар",
+  "description": "Попит, конкуренція і шанс нового каналу в ніші YouTube",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a0a0c",
+  "theme_color": "#e11d2e",
+  "lang": "uk",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
