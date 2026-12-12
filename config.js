@@ -10,5 +10,5 @@ var CONFIG = {
   BOT_NAME: '',  // імʼя бота без @ (необовʼязково — визначиться саме)
   // Адреса посередника Cloudflare (напр. https://nisha-radar.твоє-імʼя.workers.dev).
   // Коли вписана — Telegram підключається всім однією кнопкою (без токенів), працює синхронізація ПК ↔ телефон.
-  RELAY_URL: ''
+  RELAY_URL: 'https://nisha-radar.deversantt73.workers.dev'
 };
