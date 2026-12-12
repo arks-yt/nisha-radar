@@ -1,1 +1,2 @@
-try { var th = JSON.parse(localStorage.getItem('nr.theme')); document.documentElement.dataset.theme = th || 'dark'; } catch (e) { document.documentElement.dataset.theme = 'dark'; }
+/*! © 2026 Ніша Радар — Михайло (arks-yt). Усі права захищено. Копіювання без дозволу автора заборонено. Див. LICENSE.txt */
+try{var th=JSON.parse(localStorage.getItem("nr.theme"));document.documentElement.dataset.theme=th||"dark"}catch(e){document.documentElement.dataset.theme="dark"}

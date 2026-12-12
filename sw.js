@@ -1,12 +1,2 @@
-// Офлайн-оболонка програми (дані YouTube, Telegram і хмари не кешуються).
-const C = 'nisha-radar-v4';
-const SHELL = ['./', 'index.html', 'style.css', 'theme.js', 'web.js', 'analysis.js', 'core.js', 'config.js', 'tg.js', 'background.js', 'ui.js',
-  'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'];
-self.addEventListener('install', e => { e.waitUntil(caches.open(C).then(c => c.addAll(SHELL))); self.skipWaiting(); });
-self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== C).map(k => caches.delete(k))))); self.clients.claim(); });
-self.addEventListener('fetch', e => {
-  const u = new URL(e.request.url);
-  if (e.request.method !== 'GET' || u.origin !== location.origin || u.pathname.includes('/cloud/')) return;
-  e.respondWith(fetch(e.request).then(r => { const cp = r.clone(); caches.open(C).then(c => c.put(e.request, cp)); return r; }).catch(() => caches.match(e.request)));
-});
-self.addEventListener('notificationclick', e => { e.notification.close(); e.waitUntil(clients.openWindow('./')); });
+/*! © 2026 Ніша Радар — Михайло (arks-yt). Усі права захищено. Копіювання без дозволу автора заборонено. Див. LICENSE.txt */
+const C="nisha-radar-v5",SHELL=["./","index.html","style.css","theme.js","web.js","analysis.js","core.js","config.js","tg.js","background.js","ui.js","manifest.webmanifest","icons/icon-180.png","icons/icon-192.png","icons/icon-512.png"];self.addEventListener("install",e=>{e.waitUntil(caches.open(C).then(e=>e.addAll(SHELL))),self.skipWaiting()}),self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(e=>Promise.all(e.filter(e=>e!==C).map(e=>caches.delete(e))))),self.clients.claim()}),self.addEventListener("fetch",e=>{const n=new URL(e.request.url);"GET"!==e.request.method||n.origin!==location.origin||n.pathname.includes("/cloud/")||e.respondWith(fetch(e.request).then(n=>{const t=n.clone();return caches.open(C).then(n=>n.put(e.request,t)),n}).catch(()=>caches.match(e.request)))}),self.addEventListener("notificationclick",e=>{e.notification.close(),e.waitUntil(clients.openWindow("./"))});

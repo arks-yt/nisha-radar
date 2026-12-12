@@ -1,0 +1,20 @@
+© 2026 Михайло (arks-yt). Усі права захищено.
+Ніша Радар — програма для аналізу ніш YouTube.
+
+Цей код, дизайн, тексти, логотип і назва «Ніша Радар» є власністю автора.
+Без письмового дозволу автора ЗАБОРОНЕНО:
+  - копіювати, змінювати, перекладати або розповсюджувати цей код чи його частини;
+  - використовувати його для створення схожих програм або сервісів;
+  - продавати, здавати в оренду чи публікувати його від свого імені.
+Дозволено лише користуватися програмою за її прямим призначенням.
+
+Публічний доступ до репозиторію чи сайту не є дозволом на копіювання.
+Питання щодо дозволів: через GitHub — github.com/arks-yt
+
+------------------------------------------------------------
+© 2026 Mykhailo (arks-yt). All rights reserved.
+"Niche Radar" (Ніша Радар) — YouTube niche analysis software.
+This code, design, texts, logo and name are proprietary. Without the author's
+written permission you may NOT copy, modify, translate, distribute, sell,
+sublicense or use any part of it to build similar products or services.
+Public visibility of the repository or website does not grant any license.
