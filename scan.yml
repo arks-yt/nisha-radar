@@ -24,6 +24,8 @@ jobs:
           DAILY_BUDGET: ${{ vars.DAILY_BUDGET }}
           THRESHOLD: ${{ vars.THRESHOLD }}
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          RELAY_URL: ${{ vars.RELAY_URL }}
+          RELAY_KEY: ${{ secrets.RELAY_KEY }}
       - name: Зберегти результати
         run: |
           git config user.name "nisha-bot"
