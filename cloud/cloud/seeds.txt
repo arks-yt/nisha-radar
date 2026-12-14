@@ -1,0 +1,5 @@
+# Теми для хмарного автопілота — по одній у рядку.
+# Формат: тема | країна | мова   (країну й мову можна не писати)
+# Країни: US, GB, UA, PL, DE, ES, BR, IN, CA, AU.  Мови: en, uk, ru, pl, de, es, pt
+roblox war games | US | en
+roblox rust | | en
